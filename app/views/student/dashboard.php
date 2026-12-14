@@ -2,4 +2,4 @@
 
 <p>Bienvenue sur Thoth 🎓</p>
 
-<a href="/logout">Déconnexion</a>
+<a href="<?= BASE_PATH ?>/logout">Déconnexion</a>
